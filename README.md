@@ -2,7 +2,7 @@
 
 [![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-red.svg)](https://github.com/musaddiqbaluch/UseWise)
 [![Platform](https://img.shields.io/badge/platform-Android-brightgreen.svg)](https://www.android.com/)
-[![API](https://img.shields.io/badge/API-21%2B-brightgreen.svg)](https://android-arsenal.com/api?level=21)
+[![API](https://img.shields.io/badge/API-29%2B-brightgreen.svg)](https://android-arsenal.com/api?level=29)
 
 **UseWise** is a privacy-first Android application that helps you understand your digital habits through clear, insightful usage statistics. No cloud, no tracking, no internet connection required — everything stays on your device.
 
@@ -68,7 +68,8 @@ This is not just a feature — it's the **core principle** of UseWise.
 
 | Aspect | Details |
 |--------|---------|
-| **Minimum SDK** | API 21 (Android 5.0 Lollipop) |
+| **Minimum SDK** | API 29 (Android 10) |
+| **Target SDK** | API 37 (Android 14) |
 | **Architecture** | MVVM with RecyclerView + ListAdapter |
 | **Permissions** | `PACKAGE_USAGE_STATS` only |
 | **Internet** | Not required — fully offline |
