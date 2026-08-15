@@ -77,6 +77,12 @@ This is not just a feature — it's the **core principle** of UseWise.
 
 ---
 
+## 📦 Download
+
+- **GitHub Release:** [v1.0.0](https://github.com/musaddiqbaluch/UseWise/releases/tag/v1.0.0)
+
+---
+
 ## 📄 License & Legal
 
 **© 2026 Musaddiq Baluch. All Rights Reserved.**
