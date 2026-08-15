@@ -69,7 +69,7 @@ This is not just a feature — it's the **core principle** of UseWise.
 | Aspect | Details |
 |--------|---------|
 | **Minimum SDK** | API 29 (Android 10) |
-| **Target SDK** | API 37 (Android 14) |
+| **Target SDK** | API 37 (Android 17) |
 | **Architecture** | MVVM with RecyclerView + ListAdapter |
 | **Permissions** | `PACKAGE_USAGE_STATS` only |
 | **Internet** | Not required — fully offline |
